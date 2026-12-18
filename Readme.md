@@ -2,7 +2,7 @@
 
 Upload a research paper, chat with it, highlight and annotate it, and keep notes — all backed by a local-embeddings RAG pipeline with hosted open-weight models for generation and figure captioning.
 
-Built as a learning project: every line of both the backend and frontend was written and explained from scratch, with no prior React/JavaScript experience going in.
+**At a glance:** FastAPI + ChromaDB backend with section-aware chunking, local `bge-small` embeddings and an open-weight LLM on Groq; React + Vite frontend with PDF annotation; JWT auth with per-user history; and a RAGAS evaluation harness (faithfulness, answer relevancy, context precision, context recall) that caught and fixed a real context-truncation bug.
 
 ## Features
 
@@ -25,7 +25,7 @@ Built as a learning project: every line of both the backend and frontend was wri
 ## Project structure
 
 ```
-Research Assitant/
+lumen-research-assistant/
 ├── app/                      # FastAPI backend
 │   ├── main.py                # routes
 │   ├── config.py               # settings (env vars)
